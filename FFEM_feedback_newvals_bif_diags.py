@@ -36,7 +36,7 @@ I_max = 3E-2
 m_min = 1E-3
 m_max = 3E-1
 
-Transcritical_coex_data = np.genfromtxt('C:/Users/paulr/Downloads/FFEM_base_Erik_newvals_Transcritical_coex_I_m.dat', dtype=float, delimiter=' ')
+Transcritical_coex_data = np.genfromtxt('FFEM_base_Erik_newvals_Transcritical_coex_I_m.dat', dtype=float, delimiter=' ')
 DeltaI_base_Transcritical_coex=Transcritical_coex_data[:,0]
 Deltam_base_Transcritical_coex=Transcritical_coex_data[:,1]
 
@@ -46,10 +46,10 @@ m_base_trans = log_var_trans(Deltam_base_Transcritical_coex, m_min, m_max)
 
 DeltaI_Transcritical_ext = 0.6424081
 
-Hopf_data = np.genfromtxt('C:/Users/paulr/Downloads/FFEM_feedback_Erik_newvals_Hopf_I_m_v2.dat', dtype=float, delimiter=' ')
+Hopf_data = np.genfromtxt('FFEM_feedback_Erik_newvals_Hopf_I_m_v2.dat', dtype=float, delimiter=' ')
 DeltaI_Hopf=Hopf_data[:,0]
 Deltam_Hopf=Hopf_data[:,1]
-Transcritical_coex_data = np.genfromtxt('C:/Users/paulr/Downloads/FFEM_feedback_Erik_newvals_Transcritical_coex_I_m.dat', dtype=float, delimiter=' ')
+Transcritical_coex_data = np.genfromtxt('FFEM_feedback_Erik_newvals_Transcritical_coex_I_m.dat', dtype=float, delimiter=' ')
 DeltaI_Transcritical_coex=Transcritical_coex_data[:,0]
 Deltam_Transcritical_coex=Transcritical_coex_data[:,1]
 
